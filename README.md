@@ -16,10 +16,10 @@ ld -o program program.o
 ## Overview
 
 TCP server (IPv4)
-Uses socket, bind, listen, accept
-Forks a process per connection
-Handles basic HTTP requests
-Supports GET and POST
+Uses socket, bind, listen, accept. 
+Forks a process per connection. 
+Handles basic HTTP requests. 
+Supports GET and POST.
 Reads and writes files directly
 
 ---
